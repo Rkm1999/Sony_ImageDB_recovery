@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sony-avf-tools"
+version = "0.1.0"
+description = "Experimental Sony AVF_INFO still-image database recovery tool"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+sony-avf = "sony_avf:main"
+
+[tool.setuptools]
+py-modules = ["sony_avf"]
